@@ -36,7 +36,7 @@
     "registry": "https://registry.npmjs.org/"
   },
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
+    "dev": "vite --host 0.0.0.0 --port 4511 --strictPort",
     "predev": "bun run build:lib",
     "build": "bun run build:lib && bun run build:app",
     "build:app": "tsc -b && vite build",
@@ -56,7 +56,7 @@
     "bench:derived": "bun benchmarks/derived.ts",
     "bench:derived:json": "bun benchmarks/derived.ts --json artifacts/benchmarks/derived.json",
     "verify": "bun run test:typecheck && bun run test && bun run test:stress && bun run build",
-    "preview": "vite preview --host 0.0.0.0 --outDir dist-playground"
+    "preview": "vite preview --host 0.0.0.0 --outDir dist-playground --port 4611 --strictPort"
   },
   "dependencies": {
     "lodash": "^4.18.1",

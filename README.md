@@ -233,3 +233,11 @@ caps typed paths at 6 levels deep. It's deliberately small.
 
 Development setup, build, and the release process live in
 [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+## Named localhost
+
+Start the local Portless proxy with `portless proxy start --unprivileged`. Register each alias once.
+
+Run `portless alias preview.bolt 4611`, then `bun run build && bun run preview`. Open [http://preview.bolt.localhost](http://preview.bolt.localhost).
+
+Run `portless alias bolt 4511`, then `bun run dev`. Open [http://bolt.localhost](http://bolt.localhost).
